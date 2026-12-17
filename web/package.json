@@ -1,0 +1,16 @@
+{
+  "name": "ascend-landing-page",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ascend landing page and interactive demo",
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "ascend": "node server.mjs ascend",
+    "build": "node ../scripts/build-sites.mjs"
+  }
+}

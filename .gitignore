@@ -1,0 +1,31 @@
+node_modules/
+.expo/
+.wrangler/
+.env
+.env.*
+.DS_Store
+*.log
+*.tsbuildinfo
+expo-env.d.ts
+/build/
+web/ascend/app/
+*.p12
+*.p8
+*.jks
+*.pem
+*.key
+*.mobileprovision
+
+# Local references and tooling
+/References/
+/.agents/
+/skills-lock.json
+/.github/modernize/.runtime/
+
+# Local design and review materials
+/apps/ascend/docs/release.md
+/apps/ascend/docs/screen-audit.md
+/web/ARTWORK.md
+/web/DESIGN.md
+/web/PRODUCT.md
+/web/ascend/media/*.webp.json

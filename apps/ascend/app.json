@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Ascend",
+    "slug": "ascend-habits",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "mallowhabits",
+    "icon": "./assets/icon.png",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.mallow.habits"
+    },
+    "android": {
+      "package": "app.mallow.habits",
+      "allowBackup": false,
+      "adaptiveIcon": {
+        "backgroundColor": "#F5DED5",
+        "foregroundImage": "./assets/foreground.png"
+      }
+    },
+    "web": {
+      "favicon": "./assets/icon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      "expo-notifications",
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Use Face ID to unlock your Ascend habits."
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FCF8F4",
+          "image": "./assets/heart.png",
+          "imageWidth": 148
+        }
+      ],
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
